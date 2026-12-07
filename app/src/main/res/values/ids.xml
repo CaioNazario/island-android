@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="action_next_activity" type="id" />
+    <item name="action_previous_activity" type="id" />
+    <item name="action_open_floating" type="id" />
+</resources>
